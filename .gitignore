@@ -1,0 +1,9 @@
+# Archivos que genera Visual Studio al compilar
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Por si alguien deja credenciales en una copia local de la configuración
+appsettings.Local.json
